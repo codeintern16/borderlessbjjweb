@@ -5,40 +5,36 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://www.google.com https://open.spotify.com https://www.instagram.com; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-src https://www.google.com; img-src 'self' data: https:;">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>教練團隊 | Borderless BJJ</title>
+    <title>課程介紹 | Borderless BJJ</title>
     
     <!-- 1. 全站通用樣式 -->
     <link rel="stylesheet" href="../css/index.css">
     
-    <!-- 2. 「教練團隊」專屬獨立樣式 -->
-    <link rel="stylesheet" href="../css/team.css">
+    <!-- 2. 「課程介紹」專屬獨立樣式 -->
+    <link rel="stylesheet" href="../css/class.css">
 </head>
-<!-- 自訂鼠標元素 -->
-
 <body>
-    <!-- 0. 自訂鼠標元素（放在 body 內部最上方） -->
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
+    <!-- 0. 自訂鼠標元素 -->
     <!-- 1. 柔術棕帶 Header -->
     <header class="navbar">
         <div class="nav-container">
             
-            <!-- 手機版漢堡按鈕 (寬度小於 1080px 時由 CSS 喚醒) -->
+            <!-- 手機版漢堡按鈕 -->
             <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <!-- 桌面版導覽列 (路徑修正：首頁退回上一層，同層頁面直接連) -->
+            <!-- 桌面版導覽列 (路徑修正) -->
             <nav class="nav-links">
                 <a href="../index.html">首頁</a>
                 <a href="place.html">關於道館</a>
-                <a href="class.html">課程介紹</a>
-                <a href="team.html" class="active">教練團隊</a>
+                <a href="class.html" class="active">課程介紹</a>
+                <a href="team.html">教練團隊</a>
             </nav>
 
             <!-- 中心圓形 Logo -->
@@ -65,78 +61,26 @@
         <div class="mobile-menu-links">
             <a href="../index.html" class="mobile-link">首頁</a>
             <a href="place.html" class="mobile-link">關於道館</a>
-            <a href="class.html" class="mobile-link">課程介紹</a>
-            <a href="team.html" class="mobile-link active">教練團隊</a>
+            <a href="class.html" class="mobile-link active">課程介紹</a>
+            <a href="team.html" class="mobile-link">教練團隊</a>
             <a href="contact.html" class="mobile-link">預約體驗</a>
         </div>
     </div>
 
-    <!-- 2. 頁面頂部大黑 Banner (Hero Section) -->
+    <!-- 2. 頁面頂部大 Banner (Hero Section) -->
     <section class="page-hero">
         <div class="hero-content">
-            <h1 class="hero-title">INSTRUCTORS</h1>
-            <p class="hero-subtitle">專業師資團隊</p>
+            <h1 class="hero-title">OUR COURSES</h1>
+            <p class="hero-subtitle">柔術 & 角力</p>
         </div>
     </section>
 
-    <!-- 3. 教練團隊展示區塊 -->
-    <section class="coaches-section">
+    <!-- 3. 課表展示區塊 (Schedule) -->
+    <section class="schedule-section">
         <div class="container">
-            <h2 class="coaches-main-title">MEET OUR TEAM <span>/ 教練介紹</span></h2>
-            
-            <div class="coaches-grid">
-                
-                <!-- 教練 1 -->
-                <div class="coach-card">
-                    <div class="coach-img-box">
-                        <img src="../image/logo1.png" alt="總教練 Head Coach" class="coach-img">
-                        <span class="coach-badge">BJJ COACH</span>
-                    </div>
-                    <div class="coach-info">
-                        <h3 class="coach-name-zh">總教練 Name</h3>
-                        <p class="coach-title-en">Head Coach / BJJ Brown Belt</p>
-                        <ul class="coach-achievements">
-                            <li>IBJJF 國際柔術錦標賽 獲獎</li>
-                            <li>多年綜合格鬥與柔術指導經驗</li>
-                            <li>專業體適能與動作矯正認證</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- 教練 2 -->
-                <div class="coach-card">
-                    <div class="coach-img-box">
-                        <img src="../image/logo1.png" alt="柔術教練 Coach" class="coach-img">
-                        <span class="coach-badge">BJJ COACH</span>
-                    </div>
-                    <div class="coach-info">
-                        <h3 class="coach-name-zh">柔術教練 Name</h3>
-                        <p class="coach-title-en">BJJ Coach</p>
-                        <ul class="coach-achievements">
-                            <li>全國柔術公開賽 冠軍</li>
-                            <li>專攻無道服（No-Gi）降伏關節技</li>
-                            <li>初學者友善教學引導</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- 教練 3 -->
-                <div class="coach-card">
-                    <div class="coach-img-box">
-                        <img src="../image/logo1.png" alt="角力教練 Coach" class="coach-img">
-                        <span class="coach-badge">WRESTLING COACH</span>
-                    </div>
-                    <div class="coach-info">
-                        <h3 class="coach-name-zh">角力教練 Name</h3>
-                        <p class="coach-title-en">Wrestling Coach</p>
-                        <ul class="coach-achievements">
-                            <li>全運會角力項目 代表選手</li>
-                            <li>專攻站立摔技與下盤壓迫破壞</li>
-                            <li>格鬥角力專項肌力體能訓練</li>
-                        </ul>
-                    </div>
-                </div>
-
+            <h2 class="schedule-main-title">TIMETABLE <span>/ 道館週課表</span></h2>
+            <div class="schedule-img-box">
+                <img src="../image/curriculum.jpg" alt="無界柔術課表" class="schedule-img">
             </div>
         </div>
     </section>
@@ -156,7 +100,6 @@
             <span>TOP</span>
         </button>
     </div>
-
     <!-- 頁面底部黑條 -->
     <footer class="site-footer">
         <div class="footer-container">
@@ -190,10 +133,9 @@
         </div>
     </footer>
 
-    <!-- 5. 腳本引入 (確保皆使用 ../ 退出子資料夾) -->
+    <!-- 5. 腳本引入 -->
     <script src="../javascript/rolltop.js"></script>
     <script src="../javascript/hamburger.js"></script>
-    <script src="../javascript/cursor.js"></script>
 
 </body>
 </html>
