@@ -1,0 +1,46 @@
+    <!-- 1. 柔術棕帶 Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            
+            <!-- 手機版漢堡按鈕 (寬度小於 1080px 時由 CSS 喚醒) -->
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- 桌面版導覽列 -->
+            <nav class="nav-links">
+                {%- for item in nav %}
+                <a href="{{ item.href | url }}"{% if navKey == item.key %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+                {%- endfor %}
+            </nav>
+
+            <!-- 中心圓形 Logo -->
+            <a href="{{ '/' | url }}" class="nav-logo-center">
+                <img src="{{ '/image/logo1.png' | url }}" alt="Borderless BJJ Logo">
+            </a>
+
+            <!-- 右側黑色 Rank Sleeve -->
+            <div class="belt-black-sleeve">
+                <a href="{{ '/html/contact.html' | url }}" class="btn-reserve">預約體驗</a>
+                <div class="stripe-container">
+                    <div class="stripe"></div>
+                    <div class="stripe"></div>
+                    <div class="stripe"></div>
+                    <div class="stripe"></div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- 1.1 手機版全螢幕抽屜選單 (緊接在 header 後方) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            {%- for item in nav %}
+            <a href="{{ item.href | url }}" class="mobile-link{% if navKey == item.key %} active{% endif %}"{% if navKey == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            {%- endfor %}
+            <a href="{{ '/html/contact.html' | url }}" class="mobile-link">預約體驗</a>
+        </div>
+    </div>

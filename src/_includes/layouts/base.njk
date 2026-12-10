@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- 防 Clickjacking、防 XSS、強同源隔離 -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://www.google.com https://open.spotify.com https://www.instagram.com; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-src https://www.google.com; img-src 'self' data: https:;">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+
+    <!-- 基礎 SEO & 社群分享卡片 (LINE / IG 預覽) -->
+    <meta name="description" content="{{ description }}">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ ogDescription or description }}">
+    <meta property="og:image" content="{{ '/image/logo1.png' | url }}">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="{{ '/css/index.css' | url }}">
+    {%- for css in extraCss %}
+    <link rel="stylesheet" href="{{ css | url }}">
+    {%- endfor %}
+</head>
+<body>
+    {% include "partials/header.njk" %}
+    {{ content | safe }}
+    {% include "partials/footer.njk" %}
+    <script src="{{ '/javascript/rolltop.js' | url }}"></script>
+    <script src="{{ '/javascript/hamburger.js' | url }}"></script>
+</body>
+</html>

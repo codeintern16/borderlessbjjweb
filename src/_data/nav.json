@@ -1,0 +1,6 @@
+[
+  { "key": "home",  "href": "/",                "label": "首頁" },
+  { "key": "place", "href": "/html/place.html", "label": "關於道館" },
+  { "key": "class", "href": "/html/class.html", "label": "課程介紹" },
+  { "key": "team",  "href": "/html/team.html",  "label": "教練團隊" }
+]

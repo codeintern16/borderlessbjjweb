@@ -1,0 +1,41 @@
+---
+layout: layouts/base.njk
+title: 課程介紹 | Borderless BJJ
+description: Borderless BJJ 無界柔術運動工作室，鄰近捷運中山國中站。提供巴西柔術 (BJJ)、綜合格鬥 (MMA)、角力與重量訓練，歡迎新手預約體驗。
+navKey: class
+permalink: /html/class.html
+extraCss: [/css/class.css]
+---
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1 class="hero-title">OUR COURSES</h1>
+            <p class="hero-subtitle">柔術 & 角力</p>
+        </div>
+    </section>
+
+    <!-- 3. 課表展示區塊 (Schedule) -->
+    <section class="schedule-section">
+        <div class="container">
+            <h2 class="schedule-main-title">TIMETABLE <span>/ 道館週課表</span></h2>
+            <div class="schedule-img-box">
+                <img src="{{ '/image/curriculum.jpg' | url }}" alt="無界柔術課表" class="schedule-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 右下角快捷按鈕 (含 Top 按鈕) -->
+    <div class="fab-container">
+        <a href="https://open.spotify.com/show/1P2QQVMFtGvqf528ZZ8m6Z" target="_blank" class="fab-btn" title="Spotify Podcast">
+            <img src="{{ '/image/mediaicon/spotify.png' | url }}" alt="Spotify">
+        </a>
+        <a href="https://www.instagram.com/borderlessjiujitsu/" target="_blank" class="fab-btn" title="Instagram">
+            <img src="{{ '/image/mediaicon/IG.png' | url }}" alt="Instagram">
+        </a>
+        <a href="https://www.facebook.com/borderlessjiujitsu/?locale=zh_TW" target="_blank" class="fab-btn" title="Facebook">
+            <img src="{{ '/image/mediaicon/FB.png' | url }}" alt="Facebook">
+        </a>
+        <button id="backToTopBtn" class="fab-btn fab-top" title="回到頂部">
+            <span>TOP</span>
+        </button>
+    </div>
+    <!-- 頁面底部黑條 -->
