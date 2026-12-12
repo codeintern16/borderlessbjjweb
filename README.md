@@ -6,8 +6,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ## 🥋 Project Overview
 
-**Borderless BJJ (無界柔術)**網站
+Borderless BJJ (無界柔術)網站
 
 * **Live Demo**: [https://codeintern16.github.io/borderlessbjjweb/](https://codeintern16.github.io/borderlessbjjweb/)
 
+---
+
+* IG: [https://www.instagram.com/borderlessjiujitsu/](https://www.instagram.com/borderlessjiujitsu/)
+
+* FB:[https://www.facebook.com/borderlessjiujitsu/?locale=zh_TW](https://www.facebook.com/borderlessjiujitsu/?locale=zh_TW)
+
+* email: borderlessjiujitsu@gmail.com
 
